@@ -1,0 +1,20 @@
+Variables
+
+Entero = int
+Caracter = String vas con comillas
+Real = Float
+True and False Booleano
+
+Definicion
+
+Tipo, Nombre de la variable, Valor
+int =        Lauro           = 78;
+ Las variables no pueden iniciar por numero o tener espacios
+ Byte= 1 0
+ short= Entero corto
+ long = ENtero largo
+ double= Decimales con presicion
+ float = decimales
+
+
+P
